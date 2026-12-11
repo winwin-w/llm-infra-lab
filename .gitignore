@@ -1,0 +1,23 @@
+# 敏感信息
+.env
+*.env
+*.key
+*.pem
+token.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 系统与临时文件
+*.log
+Thumbs.db
+.DS_Store
+~$*
+
+# 本地计划文档与进度表（含薪资与公司信息，不上传公开仓库）
+AI方向转型培训计划-24周详细版.docx
+24周进度打卡表.xlsx
